@@ -11,6 +11,7 @@ export const wedding = {
     nl: 'Urangua & Olivier',
     yue: '艺华 & 李荣',
     jp: 'ウラングア & オリヴィエ',
+    ko: '우란구아 & 올리비에',
   },
 
   // ISO datetime, local time of the venue. Change this to your real date/time.
